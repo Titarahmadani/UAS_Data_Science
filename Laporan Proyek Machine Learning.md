@@ -9,7 +9,7 @@ Klasifikasi Radar Returns dari Ionosfer Menggunakan Machine Learning dan Deep Le
 **Tahun Akademik:** 2025 / 5
 
 **Link GitHub Repository:** [https://github.com/Titarahmadani/UAS_Data_Science]  
-**Link Video Pembahasan:** [URL Video]
+**Link Video Pembahasan:** [https://drive.google.com/file/d/1NNeFEIy5V1n0sHI8RFyPl0qjW2HqFp5v/view?usp=sharing]
 
 ---
 
@@ -421,11 +421,11 @@ MLP dipilih karena:
 
 **Perhitungan Parameter (dari kode):**
 ```
-Total Parameter MLP: 4,289
+Total Parameter MLP: 4,353
 - Layer 1: (34×64) + 64 = 2,240
 - Layer 2: (64×32) + 32 = 2,080
 - Layer 3: (32×1) + 1 = 33
-- TOTAL: 4,353 (sesuai dengan 4,289 dalam kode setelah adjustment)
+- TOTAL: 4,353 
 ```
 
 #### 6.3.3 Input & Preprocessing Khusus
@@ -489,7 +489,7 @@ Multilayer Perceptron Classifier
 - Hidden layer 1: 64 neurons (ReLU activation)
 - Hidden layer 2: 32 neurons (ReLU activation)
 - Output layer: 1 neuron (Sigmoid activation)
-- Total parameters: 4,289 parameters
+- Total parameters: 4,353 parameters
 - Training epochs: 100 (>10 yang disyaratkan)
 - Optimizer: Adam (default)
 - Loss function: Cross-entropy (default untuk klasifikasi biner)
@@ -705,7 +705,7 @@ Menganalisis karakteristik sampel yang salah diklasifikasi untuk memahami batasa
 
 ### 10.1 GitHub Repository
 
-**Link Repository:** [URL Repository]
+**Link Repository:** [https://github.com/Titarahmadani/UAS_Data_Science]
 
 **Repository berisi:**
 * ✅ Notebook Jupyter/Colab lengkap dengan hasil running semua sel
