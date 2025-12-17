@@ -5,7 +5,7 @@ Klasifikasi Radar Returns dari Ionosfer Menggunakan Machine Learning dan Deep Le
 ## 👤 Informasi
 - **Nama:** Indikasari Tita Rahmadani
 - **Repo:** (https://github.com/Titarahmadani/UAS_Data_Science)  
-- **Video:** [...]  
+- **Video:** (https://drive.google.com/file/d/1NNeFEIy5V1n0sHI8RFyPl0qjW2HqFp5v/view?usp=sharing)  
 
 ---
 
@@ -58,6 +58,7 @@ DATA-SCIENCE/
 │   ├── preprocessing.py
 │   ├── models.py
 │   ├── evaluation.py
+|    ├── train.py
 │   └── visualization.py
 │
 ├── .gitignore
