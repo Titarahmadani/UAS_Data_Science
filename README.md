@@ -58,7 +58,7 @@ DATA-SCIENCE/
 │   ├── preprocessing.py
 │   ├── models.py
 │   ├── evaluation.py
-|    ├── train.py
+|   |── train.py
 │   └── visualization.py
 │
 ├── .gitignore
@@ -75,10 +75,10 @@ DATA-SCIENCE/
 - **Tipe:** Tabular  
 
 ### Fitur Utama
-| Nama Fitur        Deskripsi                                                    |
-| ----------------- | ------------------------------------------------------------ |
-| Fitur 0-33              | Nilai riil dari pemrosesan sinyal radar (hasil fungsi autokorelasi)                 |
-| Label         | 'g' (good) atau 'b' (bad) - target klasifikasi                    |
+| Nama Fitur        Deskripsi                                                                     |
+| ----------------- | --------------------------------------------------------------------------- |
+| Fitur 0-33        | Nilai riil dari pemrosesan sinyal radar (hasil fungsi autokorelasi)         |
+| Label             | 'g' (good) atau 'b' (bad) - target klasifikasi                              |
 
 ---
 
